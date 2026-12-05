@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KeySwift: Keyboard Shortcuts</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <h1>KeySwift</h1>
+    <div class="os" role="tablist" aria-label="Operating system">
+      <button class="os-btn" role="tab" data-os="win">Windows</button>
+      <button class="os-btn" role="tab" data-os="mac">Mac</button>
+    </div>
+  </header>
+
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="Search shortcuts, like copy or tab" autocomplete="off" aria-label="Search shortcuts">
+  </div>
+
+  <nav id="cats" class="cats" aria-label="Categories"></nav>
+
+  <main id="list" class="list" aria-live="polite"></main>
+
+  <footer class="foot">
+    <a href="https://keylabzone.com/top-keyboard-shortcuts-for-students/" target="_blank" rel="noopener">Shortcuts for students guide</a>
+    <a href="https://keylabzone.com" target="_blank" rel="noopener">keylabzone.com</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
